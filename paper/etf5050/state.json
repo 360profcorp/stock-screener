@@ -16,22 +16,14 @@
  "experiment": "etf5050-20261027",
  "created_at": "2026-10-27T02:47:54+00:00",
  "activation_session": "2026-10-26",
- "processed_through": "2026-11-30",
- "cash": 444.94912842101985,
+ "processed_through": "2026-12-01",
+ "cash": 536.3208498107904,
  "shares": {
   "SPY": 6,
-  "BIL": 54
+  "BIL": 53
  },
  "receivables": [],
- "pending": [
-  {
-   "scheduled_for": "2026-12-01",
-   "reason": "monthly_rebalance",
-   "decided_on": "2026-11-30",
-   "generated_at": "2026-12-01T10:56:31+00:00",
-   "late": false
-  }
- ],
+ "pending": [],
  "equity": [
   {
    "date": "2026-10-26",
@@ -357,6 +349,19 @@
    "drawdown_pct": -2.3513,
    "SPY_close": 732.9199829101562,
    "BIL_close": 91.66999816894531
+  },
+  {
+   "date": "2026-12-01",
+   "equity": 9814.2907,
+   "cash": 536.3208,
+   "SPY_value": 4434.2999,
+   "BIL_value": 4843.67,
+   "receivable": 0,
+   "w_SPY": 0.4518,
+   "w_BIL": 0.4935,
+   "drawdown_pct": -2.1355,
+   "SPY_close": 739.0499877929688,
+   "BIL_close": 91.38999938964844
   }
  ],
  "fills": [
@@ -378,6 +383,16 @@
    "price": 91.6500015258789,
    "fee": 0.9898200164794922,
    "reason": "initial",
+   "late": true
+  },
+  {
+   "date": "2026-12-01",
+   "symbol": "BIL",
+   "side": "SELL",
+   "qty": 1,
+   "price": 91.38999938964844,
+   "fee": 0.018277999877929687,
+   "reason": "monthly_rebalance",
    "late": true
   }
  ],
@@ -411,16 +426,31 @@
    "w_BIL_after_at_open": 0.4967,
    "cash_after": 444.95,
    "fills": 0
+  },
+  {
+   "decided_on": "2026-11-30",
+   "executed_on": "2026-12-01",
+   "reason": "monthly_rebalance",
+   "late": true,
+   "basis_prev_close": 9792.65,
+   "SPY_before": 6,
+   "BIL_before": 54,
+   "SPY_after": 6,
+   "BIL_after": 53,
+   "w_SPY_after_at_open": 0.4506,
+   "w_BIL_after_at_open": 0.4946,
+   "cash_after": 536.32,
+   "fills": 1
   }
  ],
  "dividends": [],
- "fees_total": 1.9106280487060547,
+ "fees_total": 1.9289060485839844,
  "dividends_received": 0.0,
  "last_close": {
-  "SPY": 732.9199829101562,
-  "BIL": 91.66999816894531
+  "SPY": 739.0499877929688,
+  "BIL": 91.38999938964844
  },
- "revision": 26,
+ "revision": 27,
  "problems": [
   {
    "day": "2026-11-11",
@@ -431,6 +461,6 @@
   "SPY": 6,
   "BIL": 54
  },
- "updated_at": "2026-12-01T10:56:31+00:00",
- "data_date": "2026-11-30"
+ "updated_at": "2026-12-02T17:28:12+00:00",
+ "data_date": "2026-12-01"
 }
