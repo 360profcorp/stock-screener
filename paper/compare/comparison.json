@@ -4,7 +4,7 @@
  "first_entry_session": "2026-10-21",
  "common_period": {
   "start": "2026-10-20",
-  "through": "2026-12-04"
+  "through": "2026-12-07"
  },
  "books": {
   "breakout": {
@@ -12,7 +12,7 @@
    "strategy_id": "breakout-rs-first/1.0+cfg.644e0eb26cdb",
    "experiment": "cmp-2026-10-20-breakout",
    "start": "2026-10-20",
-   "processed_through": "2026-12-04",
+   "processed_through": "2026-12-07",
    "equity": 9520.672680081787,
    "cash": 9520.672680081787,
    "return_pct": -4.793273199182135,
@@ -21,8 +21,8 @@
    "open_positions": 0,
    "pending_orders": 0,
    "costs_paid_usd": 25.32043301635742,
-   "capital_invested_mean_pct": 19.42572420350329,
-   "sessions_with_position_pct": 60.60606060606061,
+   "capital_invested_mean_pct": 18.854379373988486,
+   "sessions_with_position_pct": 58.82352941176471,
    "order_outcomes": {
     "positions": 81,
     "daily_entries": 12,
@@ -38,7 +38,7 @@
    "strategy_id": "retest-rs-first/1.0+cfg.d4b20dc660ae",
    "experiment": "cmp-2026-10-20-retest",
    "start": "2026-10-20",
-   "processed_through": "2026-12-04",
+   "processed_through": "2026-12-07",
    "equity": 9669.005904575655,
    "cash": 9669.005904575655,
    "return_pct": -3.309940954243451,
@@ -47,8 +47,8 @@
    "open_positions": 0,
    "pending_orders": 0,
    "costs_paid_usd": 23.445019038848876,
-   "capital_invested_mean_pct": 35.79254060185813,
-   "sessions_with_position_pct": 75.75757575757575,
+   "capital_invested_mean_pct": 34.73981881945054,
+   "sessions_with_position_pct": 73.52941176470588,
    "order_outcomes": {
     "positions": 39,
     "daily_entries": 17,
