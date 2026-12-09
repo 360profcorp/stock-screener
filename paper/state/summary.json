@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-08T07:18:08+00:00",
+ "updated": "2026-12-09T06:11:03+00:00",
  "kind": "forward",
  "experiment": "forward-retest-rs-first-1.0+cfg.d4b20dc660ae",
  "strategy_id": "retest-rs-first/1.0+cfg.d4b20dc660ae",
  "code_fingerprint": "17454c61f631",
- "revision": 39,
- "run_id": "20261208T071808Z",
- "data_date": "2026-12-07",
+ "revision": 40,
+ "run_id": "20261209T061103Z",
+ "data_date": "2026-12-08",
  "sessions": [
   {
-   "day": "2026-12-07",
-   "raw": 22,
+   "day": "2026-12-08",
+   "raw": 70,
    "queued": 0,
    "late": false,
    "processed_late": false
   }
  ],
  "events": [],
- "processed_through": "2026-12-07",
+ "processed_through": "2026-12-08",
  "cash": 10092.257208526611,
  "open_positions": 0,
  "pending_orders": 0,
@@ -25,32 +25,32 @@
   "genuine_forward": {
    "available": true,
    "contaminated_since": null,
-   "genuine_through": "2026-12-07",
+   "genuine_through": "2026-12-08",
    "reason": null,
    "metrics": {
-    "days": 38,
+    "days": 39,
     "final_equity": 10092.257208526611,
     "return_pct": 0.9225720852661157,
     "cagr_pct": NaN,
     "max_drawdown_pct": -2.032033059959859,
     "current_drawdown_pct": -0.24161157940219002,
-    "exposure_pct": 55.26315789473685,
-    "spy_price_return_pct": -6.296772670841744,
-    "excess_vs_spy_price_pct": 7.219344756107859
+    "exposure_pct": 53.84615384615385,
+    "spy_price_return_pct": -5.878377295936299,
+    "excess_vs_spy_price_pct": 6.800949381202415
    }
   },
   "observed_portfolio": {
    "contains_reconstructed": false,
    "metrics": {
-    "days": 38,
+    "days": 39,
     "final_equity": 10092.257208526611,
     "return_pct": 0.9225720852661157,
     "cagr_pct": NaN,
     "max_drawdown_pct": -2.032033059959859,
     "current_drawdown_pct": -0.24161157940219002,
-    "exposure_pct": 55.26315789473685,
-    "spy_price_return_pct": -6.296772670841744,
-    "excess_vs_spy_price_pct": 7.219344756107859
+    "exposure_pct": 53.84615384615385,
+    "spy_price_return_pct": -5.878377295936299,
+    "excess_vs_spy_price_pct": 6.800949381202415
    }
   },
   "timely": {
