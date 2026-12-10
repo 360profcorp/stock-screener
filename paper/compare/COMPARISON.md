@@ -1,10 +1,10 @@
 # Paper comparison cmp-2026-10-20: Breakout RS-first vs Retest RS-first
 
-Common period 2026-10-20 → 2026-12-08; first possible entry 2026-10-21. Paper only, no broker. The original Retest paper book is a separate experiment.
+Common period 2026-10-20 → 2026-12-09; first possible entry 2026-10-21. Paper only, no broker. The original Retest paper book is a separate experiment.
 
 | Book | Equity | Return | Max DD | Closed | Open | Pending | Costs paid | Capital invested (mean) |
 |---|---|---|---|---|---|---|---|---|
-| breakout | $9,520.67 | -4.79 % | -7.97 % | 8 | 0 | 0 | $25.32 | 18.3 % |
-| retest | $9,669.01 | -3.31 % | -5.11 % | 8 | 0 | 0 | $23.45 | 33.7 % |
+| breakout | $9,520.67 | -4.79 % | -7.97 % | 8 | 0 | 0 | $25.32 | 17.8 % |
+| retest | $9,669.01 | -3.31 % | -5.11 % | 8 | 0 | 0 | $23.45 | 32.8 % |
 
 Forward paper comparison over the common period only. No winner is declared on the first days.
