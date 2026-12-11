@@ -2,10 +2,10 @@
  "version": "etf5050-monthly/1.0",
  "experiment": "etf5050-20261027",
  "activation_session": "2026-10-26",
- "processed_through": "2026-12-09",
- "data_date": "2026-12-09",
- "updated_at": "2026-12-10T10:26:27+00:00",
- "revision": 33,
+ "processed_through": "2026-12-10",
+ "data_date": "2026-12-10",
+ "updated_at": "2026-12-11T11:35:02+00:00",
+ "revision": 34,
  "cash": 536.32,
  "shares": {
   "SPY": 6,
@@ -22,11 +22,11 @@
    "problem": "invalid or missing bar; stopped"
   }
  ],
- "equity": 9732.73,
- "return_pct": -2.6727,
+ "equity": 9605.76,
+ "return_pct": -3.9424,
  "max_drawdown_pct": -4.9737,
- "current_drawdown_pct": -2.9488,
- "w_SPY": 0.4468,
- "w_BIL": 0.4981,
+ "current_drawdown_pct": -4.2149,
+ "w_SPY": 0.4394,
+ "w_BIL": 0.5047,
  "cagr_pct": null
 }
