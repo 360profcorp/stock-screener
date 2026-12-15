@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-12T11:30:47+00:00",
+ "updated": "2026-12-15T15:45:13+00:00",
  "kind": "forward",
  "experiment": "forward-retest-rs-first-1.0+cfg.d4b20dc660ae",
  "strategy_id": "retest-rs-first/1.0+cfg.d4b20dc660ae",
  "code_fingerprint": "17454c61f631",
- "revision": 43,
- "run_id": "20261212T113047Z",
- "data_date": "2026-12-11",
+ "revision": 44,
+ "run_id": "20261215T154513Z",
+ "data_date": "2026-12-14",
  "sessions": [
   {
-   "day": "2026-12-11",
-   "raw": 43,
+   "day": "2026-12-14",
+   "raw": 24,
    "queued": 0,
-   "late": false,
-   "processed_late": false
+   "late": true,
+   "processed_late": true
   }
  ],
  "events": [],
- "processed_through": "2026-12-11",
+ "processed_through": "2026-12-14",
  "cash": 10092.257208526611,
  "open_positions": 0,
  "pending_orders": 0,
@@ -25,32 +25,32 @@
   "genuine_forward": {
    "available": true,
    "contaminated_since": null,
-   "genuine_through": "2026-12-11",
+   "genuine_through": "2026-12-14",
    "reason": null,
    "metrics": {
-    "days": 42,
+    "days": 43,
     "final_equity": 10092.257208526611,
     "return_pct": 0.9225720852661157,
     "cagr_pct": NaN,
     "max_drawdown_pct": -2.032033059959859,
     "current_drawdown_pct": -0.24161157940219002,
-    "exposure_pct": 50.0,
-    "spy_price_return_pct": -8.35628892914545,
-    "excess_vs_spy_price_pct": 9.278861014411564
+    "exposure_pct": 48.837209302325576,
+    "spy_price_return_pct": -9.377596829470969,
+    "excess_vs_spy_price_pct": 10.300168914737085
    }
   },
   "observed_portfolio": {
    "contains_reconstructed": false,
    "metrics": {
-    "days": 42,
+    "days": 43,
     "final_equity": 10092.257208526611,
     "return_pct": 0.9225720852661157,
     "cagr_pct": NaN,
     "max_drawdown_pct": -2.032033059959859,
     "current_drawdown_pct": -0.24161157940219002,
-    "exposure_pct": 50.0,
-    "spy_price_return_pct": -8.35628892914545,
-    "excess_vs_spy_price_pct": 9.278861014411564
+    "exposure_pct": 48.837209302325576,
+    "spy_price_return_pct": -9.377596829470969,
+    "excess_vs_spy_price_pct": 10.300168914737085
    }
   },
   "timely": {
@@ -84,7 +84,8 @@
   "late_processed_sessions": [
    "2026-11-19",
    "2026-12-01",
-   "2026-12-02"
+   "2026-12-02",
+   "2026-12-14"
   ],
   "benchmark_note": "SPY comparison is price-only (dividends excluded)"
  },
