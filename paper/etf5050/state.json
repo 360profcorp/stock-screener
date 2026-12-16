@@ -567,10 +567,14 @@
   "SPY": 697.4299926757812,
   "BIL": 91.5199966430664
  },
- "revision": 36,
+ "revision": 37,
  "problems": [
   {
    "day": "2026-11-11",
+   "problem": "invalid or missing bar; stopped"
+  },
+  {
+   "day": "2026-12-15",
    "problem": "invalid or missing bar; stopped"
   }
  ],
@@ -578,6 +582,6 @@
   "SPY": 6,
   "BIL": 53
  },
- "updated_at": "2026-12-15T16:02:08+00:00",
- "data_date": "2026-12-14"
+ "updated_at": "2026-12-16T09:51:22+00:00",
+ "data_date": "2026-12-15"
 }
