@@ -1,21 +1,13 @@
 {
- "updated": "2026-12-15T15:45:13+00:00",
+ "updated": "2026-12-16T09:38:00+00:00",
  "kind": "forward",
  "experiment": "forward-retest-rs-first-1.0+cfg.d4b20dc660ae",
  "strategy_id": "retest-rs-first/1.0+cfg.d4b20dc660ae",
  "code_fingerprint": "17454c61f631",
- "revision": 44,
- "run_id": "20261215T154513Z",
+ "revision": 45,
+ "run_id": "20261216T093800Z",
  "data_date": "2026-12-14",
- "sessions": [
-  {
-   "day": "2026-12-14",
-   "raw": 24,
-   "queued": 0,
-   "late": true,
-   "processed_late": true
-  }
- ],
+ "sessions": [],
  "events": [],
  "processed_through": "2026-12-14",
  "cash": 10092.257208526611,
