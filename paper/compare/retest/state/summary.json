@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T09:45:45+00:00",
+ "updated": "2026-12-17T02:12:51+00:00",
  "book": "retest",
  "comparison": "cmp-2026-10-20",
  "strategy_id": "retest-rs-first/1.0+cfg.d4b20dc660ae",
  "code_fingerprint": "d74e0327e1d0",
- "revision": 40,
- "processed_through": "2026-12-14",
+ "revision": 41,
+ "processed_through": "2026-12-15",
  "cash": 9669.005904575655,
  "open_positions": 0,
  "pending_orders": 0,
@@ -13,32 +13,32 @@
   "genuine_forward": {
    "available": true,
    "contaminated_since": null,
-   "genuine_through": "2026-12-14",
+   "genuine_through": "2026-12-15",
    "reason": null,
    "metrics": {
-    "days": 39,
+    "days": 40,
     "final_equity": 9669.005904575655,
     "return_pct": -3.309940954243451,
     "cagr_pct": NaN,
     "max_drawdown_pct": -5.111994974105816,
     "current_drawdown_pct": -3.309940954243451,
-    "exposure_pct": 64.1025641025641,
-    "spy_price_return_pct": -9.312788018204587,
-    "excess_vs_spy_price_pct": 6.002847063961136
+    "exposure_pct": 62.5,
+    "spy_price_return_pct": -10.464856868369843,
+    "excess_vs_spy_price_pct": 7.154915914126391
    }
   },
   "observed_portfolio": {
    "contains_reconstructed": false,
    "metrics": {
-    "days": 39,
+    "days": 40,
     "final_equity": 9669.005904575655,
     "return_pct": -3.309940954243451,
     "cagr_pct": NaN,
     "max_drawdown_pct": -5.111994974105816,
     "current_drawdown_pct": -3.309940954243451,
-    "exposure_pct": 64.1025641025641,
-    "spy_price_return_pct": -9.312788018204587,
-    "excess_vs_spy_price_pct": 6.002847063961136
+    "exposure_pct": 62.5,
+    "spy_price_return_pct": -10.464856868369843,
+    "excess_vs_spy_price_pct": 7.154915914126391
    }
   },
   "timely": {
@@ -73,7 +73,8 @@
    "2026-11-19",
    "2026-12-01",
    "2026-12-02",
-   "2026-12-14"
+   "2026-12-14",
+   "2026-12-15"
   ],
   "benchmark_note": "SPY comparison is price-only (dividends excluded)"
  },
