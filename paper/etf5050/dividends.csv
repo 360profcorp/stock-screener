@@ -1,2 +1,3 @@
 symbol,ex_date,per_share,shares,amount,pay_date,paid
 SPY,2026-12-18,2.337,6,14.022000000000002,2027-01-29,False
+BIL,2026-12-22,0.319,53,16.907,2026-12-30,False
