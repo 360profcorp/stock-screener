@@ -1,4 +1,47 @@
 date,mode,ticker,rs,sector,close,level,stop,risk_pct
+2026-12-24,breakout,P,98,Information Technology,140.69,139.44,135.26,3.86
+2026-12-24,breakout,FTNT,98,Information Technology,202.14,200.85,194.82,3.62
+2026-12-24,breakout,CRL,98,Health Care,360.28,358.09,347.35,3.59
+2026-12-24,breakout,ANET,97,Information Technology,234.54,232.39,225.42,3.89
+2026-12-24,breakout,GEN,97,Information Technology,32.82,32.8,31.82,3.06
+2026-12-24,breakout,BIIB,97,Health Care,304.43,303.17,294.07,3.4
+2026-12-24,breakout,ROIV,97,Health Care,43.62,43.4,42.09,3.5
+2026-12-24,breakout,DELL,96,Information Technology,369.71,361.0,350.17,5.29
+2026-12-24,breakout,NTAP,96,Information Technology,206.18,204.58,198.44,3.75
+2026-12-24,breakout,CSCO,95,Information Technology,133.23,132.4,128.43,3.6
+2026-12-24,breakout,HPE,94,Information Technology,50.92,50.08,48.58,4.6
+2026-12-24,breakout,HPQ,93,Information Technology,32.94,32.44,31.47,4.47
+2026-12-24,breakout,ADP,93,Industrials,317.59,315.98,306.5,3.49
+2026-12-24,breakout,NUE,93,Materials,275.76,275.53,267.26,3.08
+2026-12-24,breakout,DIS,92,Communication Services,136.27,135.44,131.38,3.59
+2026-12-24,breakout,V,91,Financials,447.41,441.78,428.53,4.22
+2026-12-24,breakout,IDXX,91,Health Care,732.14,729.55,707.66,3.34
+2026-12-24,breakout,VRSN,91,Information Technology,342.37,340.32,330.11,3.58
+2026-12-24,breakout,TRGP,90,Energy,316.52,315.97,306.49,3.17
+2026-12-24,breakout,NDAQ,90,Financials,115.11,114.69,111.25,3.35
+2026-12-24,breakout,BDX,89,Health Care,212.41,210.72,204.4,3.77
+2026-12-24,breakout,MA,88,Financials,685.49,674.85,654.6,4.51
+2026-12-24,breakout,TMO,88,Health Care,728.27,727.07,705.26,3.16
+2026-12-24,breakout,IQV,88,Health Care,276.67,274.5,266.26,3.76
+2026-12-24,breakout,APP,87,Communication Services,505.65,503.66,488.55,3.38
+2026-12-24,breakout,WELL,87,Real Estate,266.81,263.01,255.12,4.38
+2026-12-24,breakout,VLTO,86,Industrials,117.65,116.79,113.29,3.71
+2026-12-24,breakout,LLY,85,Health Care,1349.81,1346.5,1306.11,3.24
+2026-12-24,breakout,SWK,85,Industrials,102.17,101.59,98.54,3.55
+2026-12-24,breakout,CTAS,85,Industrials,228.32,227.0,220.19,3.56
+2026-12-24,breakout,EXPD,85,Industrials,202.91,201.91,195.85,3.48
+2026-12-24,retest,CDW,96,Information Technology,188.06,180.77,175.35,6.76
+2026-12-24,retest,CPAY,94,Financials,470.85,451.18,437.64,7.05
+2026-12-24,retest,ILMN,93,Health Care,232.75,225.69,218.92,5.94
+2026-12-24,retest,CNC,92,Health Care,64.35,63.47,61.31,4.72
+2026-12-24,retest,A,91,Health Care,185.35,183.86,176.59,4.73
+2026-12-24,retest,FFIV,90,Information Technology,450.1,448.18,428.55,4.79
+2026-12-24,retest,LNG,88,Energy,314.6,313.12,299.57,4.78
+2026-12-24,vcp,REGN,95,Health Care,1049.51,1068.0,967.55,7.81
+2026-12-24,vcp,PLTR,92,Information Technology,208.16,210.97,195.94,5.87
+2026-12-24,vcp,DGX,92,Health Care,271.21,274.06,259.74,4.23
+2026-12-24,vcp,TRGP,90,Energy,316.52,316.71,279.46,11.71
+2026-12-24,vcp,DLTR,89,Consumer Staples,147.31,152.04,140.53,4.6
 2026-10-29,breakout,URI,88,Industrials,1198.68,1189.01,1153.34,3.78
 2026-10-29,breakout,WSM,86,Consumer Discretionary,259.86,254.37,246.74,5.05
 2026-10-29,breakout,DGX,86,Health Care,252.92,249.73,242.24,4.22
