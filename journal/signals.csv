@@ -1,4 +1,18 @@
 date,mode,ticker,rs,sector,close,level,stop,risk_pct
+2026-12-28,breakout,MSI,93,Information Technology,569.8,569.37,552.29,3.07
+2026-12-28,breakout,DLTR,92,Consumer Staples,153.58,149.84,145.34,5.36
+2026-12-28,breakout,MCK,92,Health Care,1098.5,1094.21,1061.38,3.38
+2026-12-28,breakout,ACN,90,Information Technology,227.42,227.21,220.39,3.09
+2026-12-28,breakout,CAH,89,Health Care,279.77,279.4,271.02,3.13
+2026-12-28,breakout,VEEV,89,Health Care,277.66,275.68,267.41,3.69
+2026-12-28,breakout,FDS,87,Financials,312.78,311.99,302.63,3.24
+2026-12-28,breakout,TGT,86,Consumer Staples,162.17,161.94,157.08,3.14
+2026-12-28,breakout,AJG,86,Financials,287.76,287.01,278.4,3.25
+2026-12-28,breakout,HAS,85,Consumer Discretionary,108.33,108.29,105.04,3.04
+2026-12-28,breakout,MRSH,85,Financials,214.74,214.29,207.86,3.2
+2026-12-28,retest,AMD,96,Information Technology,484.13,460.44,446.63,7.75
+2026-12-28,retest,VLO,94,Energy,366.07,363.0,352.03,3.83
+2026-12-28,vcp,VLO,94,Energy,366.07,374.95,352.03,3.83
 2026-12-24,breakout,P,98,Information Technology,140.69,139.44,135.26,3.86
 2026-12-24,breakout,FTNT,98,Information Technology,202.14,200.85,194.82,3.62
 2026-12-24,breakout,CRL,98,Health Care,360.28,358.09,347.35,3.59
