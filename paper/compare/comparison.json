@@ -4,7 +4,7 @@
  "first_entry_session": "2026-10-21",
  "common_period": {
   "start": "2026-10-20",
-  "through": "2026-12-24"
+  "through": "2026-12-28"
  },
  "books": {
   "breakout": {
@@ -12,304 +12,218 @@
    "strategy_id": "breakout-rs-first/1.0+cfg.644e0eb26cdb",
    "experiment": "cmp-2026-10-20-breakout",
    "start": "2026-10-20",
-   "processed_through": "2026-12-24",
-   "equity": 9520.672680081787,
-   "cash": 9520.672680081787,
-   "return_pct": -4.793273199182135,
+   "processed_through": "2026-12-28",
+   "equity": 9518.713004224244,
+   "cash": 4095.72316657776,
+   "return_pct": -4.8128699577575595,
    "max_drawdown_pct": -7.969175167695097,
    "closed_trades": 8,
-   "open_positions": 0,
-   "pending_orders": 31,
-   "costs_paid_usd": 25.32043301635742,
-   "capital_invested_mean_pct": 13.639338270544862,
-   "sessions_with_position_pct": 42.5531914893617,
+   "open_positions": 3,
+   "pending_orders": 19,
+   "costs_paid_usd": 30.73996299987793,
+   "capital_invested_mean_pct": 14.54209957569004,
+   "sessions_with_position_pct": 43.75,
    "order_outcomes": {
     "positions": 81,
-    "daily_entries": 12,
-    "entered": 8,
+    "daily_entries": 40,
+    "entered": 11,
     "ticker_open": 5,
     "no_trade_open_below_stop": 2
    },
-   "positions": [],
-   "pending": [
+   "positions": [
     {
      "ticker": "CRL",
-     "signal_date": "2026-12-24",
-     "rs": 98.0,
-     "rank": 1,
+     "qty": 5,
+     "entry": 359.010009765625,
      "stop": 347.3472964477539,
-     "scheduled_for": "2026-12-28",
-     "generated_at": "2026-12-26T02:11:26+00:00"
+     "entry_date": "2026-12-28"
     },
     {
      "ticker": "FTNT",
-     "signal_date": "2026-12-24",
-     "rs": 98.0,
-     "rank": 2,
+     "qty": 9,
+     "entry": 202.25999450683594,
      "stop": 194.82450592041016,
-     "scheduled_for": "2026-12-28",
-     "generated_at": "2026-12-26T02:11:26+00:00"
+     "entry_date": "2026-12-28"
     },
     {
      "ticker": "P",
-     "signal_date": "2026-12-24",
-     "rs": 98.0,
-     "rank": 3,
+     "qty": 13,
+     "entry": 138.77999877929688,
      "stop": 135.25680236816405,
-     "scheduled_for": "2026-12-28",
-     "generated_at": "2026-12-26T02:11:26+00:00"
-    },
+     "entry_date": "2026-12-28"
+    }
+   ],
+   "pending": [
     {
-     "ticker": "ANET",
-     "signal_date": "2026-12-24",
-     "rs": 97.0,
-     "rank": 4,
-     "stop": 225.41829940795898,
-     "scheduled_for": "2026-12-28",
-     "generated_at": "2026-12-26T02:11:26+00:00"
-    },
-    {
-     "ticker": "BIIB",
-     "signal_date": "2026-12-24",
-     "rs": 97.0,
-     "rank": 5,
-     "stop": 294.07491302490234,
-     "scheduled_for": "2026-12-28",
-     "generated_at": "2026-12-26T02:11:26+00:00"
-    },
-    {
-     "ticker": "GEN",
-     "signal_date": "2026-12-24",
-     "rs": 97.0,
-     "rank": 6,
-     "stop": 31.81599925994873,
-     "scheduled_for": "2026-12-28",
-     "generated_at": "2026-12-26T02:11:26+00:00"
+     "ticker": "CRL",
+     "signal_date": "2026-12-28",
+     "rs": 98.0,
+     "rank": 1,
+     "stop": 350.16029052734376,
+     "scheduled_for": "2026-12-29",
+     "generated_at": "2026-12-29T04:11:04+00:00"
     },
     {
      "ticker": "ROIV",
-     "signal_date": "2026-12-24",
-     "rs": 97.0,
-     "rank": 7,
-     "stop": 42.09315044403076,
-     "scheduled_for": "2026-12-28",
-     "generated_at": "2026-12-26T02:11:26+00:00"
-    },
-    {
-     "ticker": "DELL",
-     "signal_date": "2026-12-24",
+     "signal_date": "2026-12-28",
      "rs": 96.0,
-     "rank": 8,
-     "stop": 350.17,
-     "scheduled_for": "2026-12-28",
-     "generated_at": "2026-12-26T02:11:26+00:00"
-    },
-    {
-     "ticker": "NTAP",
-     "signal_date": "2026-12-24",
-     "rs": 96.0,
-     "rank": 9,
-     "stop": 198.44260177612304,
-     "scheduled_for": "2026-12-28",
-     "generated_at": "2026-12-26T02:11:26+00:00"
-    },
-    {
-     "ticker": "CSCO",
-     "signal_date": "2026-12-24",
-     "rs": 95.0,
-     "rank": 10,
-     "stop": 128.42799407958984,
-     "scheduled_for": "2026-12-28",
-     "generated_at": "2026-12-26T02:11:26+00:00"
-    },
-    {
-     "ticker": "HPE",
-     "signal_date": "2026-12-24",
-     "rs": 94.0,
-     "rank": 11,
-     "stop": 48.577601776123046,
-     "scheduled_for": "2026-12-28",
-     "generated_at": "2026-12-26T02:11:26+00:00"
-    },
-    {
-     "ticker": "ADP",
-     "signal_date": "2026-12-24",
-     "rs": 93.0,
-     "rank": 12,
-     "stop": 306.5006106567383,
-     "scheduled_for": "2026-12-28",
-     "generated_at": "2026-12-26T02:11:26+00:00"
-    },
-    {
-     "ticker": "HPQ",
-     "signal_date": "2026-12-24",
-     "rs": 93.0,
-     "rank": 13,
-     "stop": 31.466798667907714,
-     "scheduled_for": "2026-12-28",
-     "generated_at": "2026-12-26T02:11:26+00:00"
+     "rank": 2,
+     "stop": 42.52480014801025,
+     "scheduled_for": "2026-12-29",
+     "generated_at": "2026-12-29T04:11:04+00:00"
     },
     {
      "ticker": "NUE",
-     "signal_date": "2026-12-24",
+     "signal_date": "2026-12-28",
+     "rs": 94.0,
+     "rank": 3,
+     "stop": 267.7297094726562,
+     "scheduled_for": "2026-12-29",
+     "generated_at": "2026-12-29T04:11:04+00:00"
+    },
+    {
+     "ticker": "ADP",
+     "signal_date": "2026-12-28",
      "rs": 93.0,
-     "rank": 14,
-     "stop": 267.264098815918,
-     "scheduled_for": "2026-12-28",
-     "generated_at": "2026-12-26T02:11:26+00:00"
+     "rank": 4,
+     "stop": 308.3533142089844,
+     "scheduled_for": "2026-12-29",
+     "generated_at": "2026-12-29T04:11:04+00:00"
     },
     {
-     "ticker": "DIS",
-     "signal_date": "2026-12-24",
+     "ticker": "MSI",
+     "signal_date": "2026-12-28",
+     "rs": 93.0,
+     "rank": 5,
+     "stop": 552.2888952636719,
+     "scheduled_for": "2026-12-29",
+     "generated_at": "2026-12-29T04:11:04+00:00"
+    },
+    {
+     "ticker": "DLTR",
+     "signal_date": "2026-12-28",
      "rs": 92.0,
-     "rank": 15,
-     "stop": 131.37680236816405,
-     "scheduled_for": "2026-12-28",
-     "generated_at": "2026-12-26T02:11:26+00:00"
+     "rank": 6,
+     "stop": 145.3447964477539,
+     "scheduled_for": "2026-12-29",
+     "generated_at": "2026-12-29T04:11:04+00:00"
     },
     {
-     "ticker": "IDXX",
-     "signal_date": "2026-12-24",
-     "rs": 91.0,
-     "rank": 16,
-     "stop": 707.6634881591797,
-     "scheduled_for": "2026-12-28",
-     "generated_at": "2026-12-26T02:11:26+00:00"
-    },
-    {
-     "ticker": "V",
-     "signal_date": "2026-12-24",
-     "rs": 91.0,
-     "rank": 17,
-     "stop": 428.52659881591796,
-     "scheduled_for": "2026-12-28",
-     "generated_at": "2026-12-26T02:11:26+00:00"
+     "ticker": "MCK",
+     "signal_date": "2026-12-28",
+     "rs": 92.0,
+     "rank": 7,
+     "stop": 1061.3836621093749,
+     "scheduled_for": "2026-12-29",
+     "generated_at": "2026-12-29T04:11:04+00:00"
     },
     {
      "ticker": "VRSN",
-     "signal_date": "2026-12-24",
-     "rs": 91.0,
-     "rank": 18,
-     "stop": 330.1104071044922,
-     "scheduled_for": "2026-12-28",
-     "generated_at": "2026-12-26T02:11:26+00:00"
+     "signal_date": "2026-12-28",
+     "rs": 92.0,
+     "rank": 8,
+     "stop": 332.5063082885742,
+     "scheduled_for": "2026-12-29",
+     "generated_at": "2026-12-29T04:11:04+00:00"
     },
     {
-     "ticker": "NDAQ",
-     "signal_date": "2026-12-24",
+     "ticker": "ACN",
+     "signal_date": "2026-12-28",
      "rs": 90.0,
-     "rank": 19,
-     "stop": 111.24930236816407,
-     "scheduled_for": "2026-12-28",
-     "generated_at": "2026-12-26T02:11:26+00:00"
-    },
-    {
-     "ticker": "TRGP",
-     "signal_date": "2026-12-24",
-     "rs": 90.0,
-     "rank": 20,
-     "stop": 306.490901184082,
-     "scheduled_for": "2026-12-28",
-     "generated_at": "2026-12-26T02:11:26+00:00"
+     "rank": 9,
+     "stop": 220.39370651245116,
+     "scheduled_for": "2026-12-29",
+     "generated_at": "2026-12-29T04:11:04+00:00"
     },
     {
      "ticker": "BDX",
-     "signal_date": "2026-12-24",
+     "signal_date": "2026-12-28",
+     "rs": 90.0,
+     "rank": 10,
+     "stop": 206.23170059204102,
+     "scheduled_for": "2026-12-29",
+     "generated_at": "2026-12-29T04:11:04+00:00"
+    },
+    {
+     "ticker": "CAH",
+     "signal_date": "2026-12-28",
      "rs": 89.0,
-     "rank": 21,
-     "stop": 204.39840118408202,
-     "scheduled_for": "2026-12-28",
-     "generated_at": "2026-12-26T02:11:26+00:00"
+     "rank": 11,
+     "stop": 271.0179940795898,
+     "scheduled_for": "2026-12-29",
+     "generated_at": "2026-12-29T04:11:04+00:00"
     },
     {
-     "ticker": "IQV",
-     "signal_date": "2026-12-24",
-     "rs": 88.0,
-     "rank": 22,
-     "stop": 266.265,
-     "scheduled_for": "2026-12-28",
-     "generated_at": "2026-12-26T02:11:26+00:00"
+     "ticker": "VEEV",
+     "signal_date": "2026-12-28",
+     "rs": 89.0,
+     "rank": 12,
+     "stop": 267.4095928955078,
+     "scheduled_for": "2026-12-29",
+     "generated_at": "2026-12-29T04:11:04+00:00"
     },
     {
-     "ticker": "MA",
-     "signal_date": "2026-12-24",
-     "rs": 88.0,
-     "rank": 23,
-     "stop": 654.6044763183594,
-     "scheduled_for": "2026-12-28",
-     "generated_at": "2026-12-26T02:11:26+00:00"
-    },
-    {
-     "ticker": "TMO",
-     "signal_date": "2026-12-24",
-     "rs": 88.0,
-     "rank": 24,
-     "stop": 705.2579071044921,
-     "scheduled_for": "2026-12-28",
-     "generated_at": "2026-12-26T02:11:26+00:00"
-    },
-    {
-     "ticker": "APP",
-     "signal_date": "2026-12-24",
+     "ticker": "FDS",
+     "signal_date": "2026-12-28",
      "rs": 87.0,
-     "rank": 25,
-     "stop": 488.54922668457027,
-     "scheduled_for": "2026-12-28",
-     "generated_at": "2026-12-26T02:11:26+00:00"
-    },
-    {
-     "ticker": "WELL",
-     "signal_date": "2026-12-24",
-     "rs": 87.0,
-     "rank": 26,
-     "stop": 255.11970947265624,
-     "scheduled_for": "2026-12-28",
-     "generated_at": "2026-12-26T02:11:26+00:00"
+     "rank": 13,
+     "stop": 302.63029052734373,
+     "scheduled_for": "2026-12-29",
+     "generated_at": "2026-12-29T04:11:04+00:00"
     },
     {
      "ticker": "VLTO",
-     "signal_date": "2026-12-24",
+     "signal_date": "2026-12-28",
+     "rs": 87.0,
+     "rank": 14,
+     "stop": 114.23689674377441,
+     "scheduled_for": "2026-12-29",
+     "generated_at": "2026-12-29T04:11:04+00:00"
+    },
+    {
+     "ticker": "AJG",
+     "signal_date": "2026-12-28",
      "rs": 86.0,
-     "rank": 27,
-     "stop": 113.28630088806152,
-     "scheduled_for": "2026-12-28",
-     "generated_at": "2026-12-26T02:11:26+00:00"
+     "rank": 15,
+     "stop": 278.39970947265624,
+     "scheduled_for": "2026-12-29",
+     "generated_at": "2026-12-29T04:11:04+00:00"
+    },
+    {
+     "ticker": "TGT",
+     "signal_date": "2026-12-28",
+     "rs": 86.0,
+     "rank": 16,
+     "stop": 157.08180236816406,
+     "scheduled_for": "2026-12-29",
+     "generated_at": "2026-12-29T04:11:04+00:00"
     },
     {
      "ticker": "CTAS",
-     "signal_date": "2026-12-24",
+     "signal_date": "2026-12-28",
      "rs": 85.0,
-     "rank": 28,
-     "stop": 220.19,
-     "scheduled_for": "2026-12-28",
-     "generated_at": "2026-12-26T02:11:26+00:00"
+     "rank": 17,
+     "stop": 221.62559585571287,
+     "scheduled_for": "2026-12-29",
+     "generated_at": "2026-12-29T04:11:04+00:00"
     },
     {
-     "ticker": "EXPD",
-     "signal_date": "2026-12-24",
+     "ticker": "HAS",
+     "signal_date": "2026-12-28",
      "rs": 85.0,
-     "rank": 29,
-     "stop": 195.85270355224608,
-     "scheduled_for": "2026-12-28",
-     "generated_at": "2026-12-26T02:11:26+00:00"
+     "rank": 18,
+     "stop": 105.04130088806151,
+     "scheduled_for": "2026-12-29",
+     "generated_at": "2026-12-29T04:11:04+00:00"
     },
     {
-     "ticker": "LLY",
-     "signal_date": "2026-12-24",
+     "ticker": "MRSH",
+     "signal_date": "2026-12-28",
      "rs": 85.0,
-     "rank": 30,
-     "stop": 1306.105,
-     "scheduled_for": "2026-12-28",
-     "generated_at": "2026-12-26T02:11:26+00:00"
-    },
-    {
-     "ticker": "SWK",
-     "signal_date": "2026-12-24",
-     "rs": 85.0,
-     "rank": 31,
-     "stop": 98.5422964477539,
-     "scheduled_for": "2026-12-28",
-     "generated_at": "2026-12-26T02:11:26+00:00"
+     "rank": 19,
+     "stop": 207.86129348754883,
+     "scheduled_for": "2026-12-29",
+     "generated_at": "2026-12-29T04:11:04+00:00"
     }
    ]
   },
@@ -318,87 +232,82 @@
    "strategy_id": "retest-rs-first/1.0+cfg.d4b20dc660ae",
    "experiment": "cmp-2026-10-20-retest",
    "start": "2026-10-20",
-   "processed_through": "2026-12-24",
-   "equity": 9669.005904575655,
-   "cash": 9669.005904575655,
-   "return_pct": -3.309940954243451,
+   "processed_through": "2026-12-28",
+   "equity": 9693.415650715182,
+   "cash": 5134.295716633151,
+   "return_pct": -3.065843492848175,
    "max_drawdown_pct": -5.111994974105816,
    "closed_trades": 8,
-   "open_positions": 0,
-   "pending_orders": 7,
-   "costs_paid_usd": 23.445019038848876,
-   "capital_invested_mean_pct": 25.130932763006776,
-   "sessions_with_position_pct": 53.191489361702125,
+   "open_positions": 3,
+   "pending_orders": 4,
+   "costs_paid_usd": 27.975199046783445,
+   "capital_invested_mean_pct": 25.587229215706213,
+   "sessions_with_position_pct": 54.166666666666664,
    "order_outcomes": {
     "positions": 39,
-    "daily_entries": 17,
-    "entered": 8,
+    "daily_entries": 21,
+    "entered": 11,
     "ticker_open": 6
    },
-   "positions": [],
-   "pending": [
+   "positions": [
     {
      "ticker": "CDW",
-     "signal_date": "2026-12-24",
-     "rs": 96.0,
-     "rank": 1,
+     "qty": 8,
+     "entry": 186.4499969482422,
      "stop": 175.3469041442871,
-     "scheduled_for": "2026-12-28",
-     "generated_at": "2026-12-26T02:11:26+00:00"
+     "entry_date": "2026-12-28"
     },
     {
      "ticker": "CPAY",
-     "signal_date": "2026-12-24",
-     "rs": 94.0,
-     "rank": 2,
+     "qty": 3,
+     "entry": 469.8699951171875,
      "stop": 437.6445928955078,
-     "scheduled_for": "2026-12-28",
-     "generated_at": "2026-12-26T02:11:26+00:00"
+     "entry_date": "2026-12-28"
     },
     {
      "ticker": "ILMN",
-     "signal_date": "2026-12-24",
-     "rs": 93.0,
-     "rank": 3,
+     "qty": 7,
+     "entry": 232.7100067138672,
      "stop": 218.91930236816407,
-     "scheduled_for": "2026-12-28",
-     "generated_at": "2026-12-26T02:11:26+00:00"
+     "entry_date": "2026-12-28"
+    }
+   ],
+   "pending": [
+    {
+     "ticker": "AMD",
+     "signal_date": "2026-12-28",
+     "rs": 96.0,
+     "rank": 1,
+     "stop": 446.6268023681641,
+     "scheduled_for": "2026-12-29",
+     "generated_at": "2026-12-29T04:11:04+00:00"
     },
     {
-     "ticker": "CNC",
-     "signal_date": "2026-12-24",
-     "rs": 92.0,
+     "ticker": "CDW",
+     "signal_date": "2026-12-28",
+     "rs": 96.0,
+     "rank": 2,
+     "stop": 175.3469041442871,
+     "scheduled_for": "2026-12-29",
+     "generated_at": "2026-12-29T04:11:04+00:00"
+    },
+    {
+     "ticker": "VLO",
+     "signal_date": "2026-12-28",
+     "rs": 94.0,
+     "rank": 3,
+     "stop": 352.0324130249023,
+     "scheduled_for": "2026-12-29",
+     "generated_at": "2026-12-29T04:11:04+00:00"
+    },
+    {
+     "ticker": "ILMN",
+     "signal_date": "2026-12-28",
+     "rs": 93.0,
      "rank": 4,
-     "stop": 61.313699111938476,
-     "scheduled_for": "2026-12-28",
-     "generated_at": "2026-12-26T02:11:26+00:00"
-    },
-    {
-     "ticker": "A",
-     "signal_date": "2026-12-24",
-     "rs": 91.0,
-     "rank": 5,
-     "stop": 176.58850296020506,
-     "scheduled_for": "2026-12-28",
-     "generated_at": "2026-12-26T02:11:26+00:00"
-    },
-    {
-     "ticker": "FFIV",
-     "signal_date": "2026-12-24",
-     "rs": 90.0,
-     "rank": 6,
-     "stop": 428.5459881591797,
-     "scheduled_for": "2026-12-28",
-     "generated_at": "2026-12-26T02:11:26+00:00"
-    },
-    {
-     "ticker": "LNG",
-     "signal_date": "2026-12-24",
-     "rs": 88.0,
-     "rank": 7,
-     "stop": 299.5747964477539,
-     "scheduled_for": "2026-12-28",
-     "generated_at": "2026-12-26T02:11:26+00:00"
+     "stop": 218.91930236816407,
+     "scheduled_for": "2026-12-29",
+     "generated_at": "2026-12-29T04:11:04+00:00"
     }
    ]
   }
