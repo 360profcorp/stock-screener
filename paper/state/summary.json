@@ -1,56 +1,60 @@
 {
- "updated": "2026-12-26T01:48:07+00:00",
+ "updated": "2026-12-29T04:01:36+00:00",
  "kind": "forward",
  "experiment": "forward-retest-rs-first-1.0+cfg.d4b20dc660ae",
  "strategy_id": "retest-rs-first/1.0+cfg.d4b20dc660ae",
  "code_fingerprint": "17454c61f631",
- "revision": 53,
- "run_id": "20261226T014807Z",
- "data_date": "2026-12-24",
+ "revision": 54,
+ "run_id": "20261229T040136Z",
+ "data_date": "2026-12-28",
  "sessions": [
   {
-   "day": "2026-12-24",
-   "raw": 42,
-   "queued": 7,
+   "day": "2026-12-28",
+   "raw": 28,
+   "queued": 4,
    "late": false,
    "processed_late": false
   }
  ],
- "events": [],
- "processed_through": "2026-12-24",
- "cash": 10092.257208526611,
- "open_positions": 0,
- "pending_orders": 7,
+ "events": [
+  "BUY CDW 9 @ 186.45 stop 175.35",
+  "BUY CPAY 3 @ 469.87 stop 437.64",
+  "BUY ILMN 7 @ 232.71 stop 218.92"
+ ],
+ "processed_through": "2026-12-28",
+ "cash": 5370.9105736389165,
+ "open_positions": 3,
+ "pending_orders": 4,
  "forward": {
   "genuine_forward": {
    "available": true,
    "contaminated_since": null,
-   "genuine_through": "2026-12-24",
+   "genuine_through": "2026-12-28",
    "reason": null,
    "metrics": {
-    "days": 51,
-    "final_equity": 10092.257208526611,
-    "return_pct": 0.9225720852661157,
+    "days": 52,
+    "final_equity": 10118.71050039673,
+    "return_pct": 1.1871050039673037,
     "cagr_pct": NaN,
     "max_drawdown_pct": -2.032033059959859,
-    "current_drawdown_pct": -0.24161157940219002,
-    "exposure_pct": 41.17647058823529,
-    "spy_price_return_pct": -3.8162676778707882,
-    "excess_vs_spy_price_pct": 4.7388397631369035
+    "current_drawdown_pct": 0.0,
+    "exposure_pct": 42.30769230769231,
+    "spy_price_return_pct": -4.030660015610921,
+    "excess_vs_spy_price_pct": 5.217765019578224
    }
   },
   "observed_portfolio": {
    "contains_reconstructed": false,
    "metrics": {
-    "days": 51,
-    "final_equity": 10092.257208526611,
-    "return_pct": 0.9225720852661157,
+    "days": 52,
+    "final_equity": 10118.71050039673,
+    "return_pct": 1.1871050039673037,
     "cagr_pct": NaN,
     "max_drawdown_pct": -2.032033059959859,
-    "current_drawdown_pct": -0.24161157940219002,
-    "exposure_pct": 41.17647058823529,
-    "spy_price_return_pct": -3.8162676778707882,
-    "excess_vs_spy_price_pct": 4.7388397631369035
+    "current_drawdown_pct": 0.0,
+    "exposure_pct": 42.30769230769231,
+    "spy_price_return_pct": -4.030660015610921,
+    "excess_vs_spy_price_pct": 5.217765019578224
    }
   },
   "timely": {
@@ -62,7 +66,7 @@
     "expectancy_usd": 18.451441705322416,
     "total_pnl_usd": 92.25720852661209
    },
-   "open_positions": 0,
+   "open_positions": 3,
    "note": "trade-level statistics, not a counterfactual portfolio return"
   },
   "reconstructed": {
