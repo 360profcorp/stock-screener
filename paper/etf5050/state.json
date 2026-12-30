@@ -16,7 +16,7 @@
  "experiment": "etf5050-20261027",
  "created_at": "2026-10-27T02:47:54+00:00",
  "activation_session": "2026-10-26",
- "processed_through": "2026-12-28",
+ "processed_through": "2026-12-29",
  "cash": 536.3208498107904,
  "shares": {
   "SPY": 6,
@@ -609,6 +609,19 @@
    "drawdown_pct": -1.8816,
    "SPY_close": 738.5800170898438,
    "BIL_close": 91.33999633789062
+  },
+  {
+   "date": "2026-12-29",
+   "equity": 9826.4199,
+   "cash": 536.3208,
+   "SPY_value": 4417.6201,
+   "BIL_value": 4841.5499,
+   "receivable": 30.929,
+   "w_SPY": 0.4496,
+   "w_BIL": 0.4927,
+   "drawdown_pct": -2.0146,
+   "SPY_close": 736.27001953125,
+   "BIL_close": 91.3499984741211
   }
  ],
  "fills": [
@@ -713,10 +726,10 @@
  "fees_total": 1.9289060485839844,
  "dividends_received": 0.0,
  "last_close": {
-  "SPY": 738.5800170898438,
-  "BIL": 91.33999633789062
+  "SPY": 736.27001953125,
+  "BIL": 91.3499984741211
  },
- "revision": 46,
+ "revision": 47,
  "problems": [
   {
    "day": "2026-11-11",
@@ -743,6 +756,6 @@
   "SPY": 6,
   "BIL": 53
  },
- "updated_at": "2026-12-29T04:13:54+00:00",
- "data_date": "2026-12-28"
+ "updated_at": "2026-12-30T02:42:37+00:00",
+ "data_date": "2026-12-29"
 }
