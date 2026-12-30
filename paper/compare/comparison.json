@@ -4,7 +4,7 @@
  "first_entry_session": "2026-10-21",
  "common_period": {
   "start": "2026-10-20",
-  "through": "2026-12-28"
+  "through": "2026-12-29"
  },
  "books": {
   "breakout": {
@@ -12,22 +12,22 @@
    "strategy_id": "breakout-rs-first/1.0+cfg.644e0eb26cdb",
    "experiment": "cmp-2026-10-20-breakout",
    "start": "2026-10-20",
-   "processed_through": "2026-12-28",
-   "equity": 9518.713004224244,
-   "cash": 4095.72316657776,
-   "return_pct": -4.8128699577575595,
+   "processed_through": "2026-12-29",
+   "equity": 9497.489841639443,
+   "cash": 4114.399921595498,
+   "return_pct": -5.025101583605574,
    "max_drawdown_pct": -7.969175167695097,
-   "closed_trades": 8,
+   "closed_trades": 10,
    "open_positions": 3,
-   "pending_orders": 19,
-   "costs_paid_usd": 30.73996299987793,
-   "capital_invested_mean_pct": 14.54209957569004,
-   "sessions_with_position_pct": 43.75,
+   "pending_orders": 0,
+   "costs_paid_usd": 37.887947934226986,
+   "capital_invested_mean_pct": 15.402037963452264,
+   "sessions_with_position_pct": 44.89795918367347,
    "order_outcomes": {
-    "positions": 81,
+    "positions": 97,
     "daily_entries": 40,
-    "entered": 11,
-    "ticker_open": 5,
+    "entered": 13,
+    "ticker_open": 6,
     "no_trade_open_below_stop": 2
    },
    "positions": [
@@ -46,208 +46,36 @@
      "entry_date": "2026-12-28"
     },
     {
-     "ticker": "P",
-     "qty": 13,
-     "entry": 138.77999877929688,
-     "stop": 135.25680236816405,
-     "entry_date": "2026-12-28"
+     "ticker": "NUE",
+     "qty": 6,
+     "entry": 279.0400085449219,
+     "stop": 267.7297094726562,
+     "entry_date": "2026-12-29"
     }
    ],
-   "pending": [
-    {
-     "ticker": "CRL",
-     "signal_date": "2026-12-28",
-     "rs": 98.0,
-     "rank": 1,
-     "stop": 350.16029052734376,
-     "scheduled_for": "2026-12-29",
-     "generated_at": "2026-12-29T04:11:04+00:00"
-    },
-    {
-     "ticker": "ROIV",
-     "signal_date": "2026-12-28",
-     "rs": 96.0,
-     "rank": 2,
-     "stop": 42.52480014801025,
-     "scheduled_for": "2026-12-29",
-     "generated_at": "2026-12-29T04:11:04+00:00"
-    },
-    {
-     "ticker": "NUE",
-     "signal_date": "2026-12-28",
-     "rs": 94.0,
-     "rank": 3,
-     "stop": 267.7297094726562,
-     "scheduled_for": "2026-12-29",
-     "generated_at": "2026-12-29T04:11:04+00:00"
-    },
-    {
-     "ticker": "ADP",
-     "signal_date": "2026-12-28",
-     "rs": 93.0,
-     "rank": 4,
-     "stop": 308.3533142089844,
-     "scheduled_for": "2026-12-29",
-     "generated_at": "2026-12-29T04:11:04+00:00"
-    },
-    {
-     "ticker": "MSI",
-     "signal_date": "2026-12-28",
-     "rs": 93.0,
-     "rank": 5,
-     "stop": 552.2888952636719,
-     "scheduled_for": "2026-12-29",
-     "generated_at": "2026-12-29T04:11:04+00:00"
-    },
-    {
-     "ticker": "DLTR",
-     "signal_date": "2026-12-28",
-     "rs": 92.0,
-     "rank": 6,
-     "stop": 145.3447964477539,
-     "scheduled_for": "2026-12-29",
-     "generated_at": "2026-12-29T04:11:04+00:00"
-    },
-    {
-     "ticker": "MCK",
-     "signal_date": "2026-12-28",
-     "rs": 92.0,
-     "rank": 7,
-     "stop": 1061.3836621093749,
-     "scheduled_for": "2026-12-29",
-     "generated_at": "2026-12-29T04:11:04+00:00"
-    },
-    {
-     "ticker": "VRSN",
-     "signal_date": "2026-12-28",
-     "rs": 92.0,
-     "rank": 8,
-     "stop": 332.5063082885742,
-     "scheduled_for": "2026-12-29",
-     "generated_at": "2026-12-29T04:11:04+00:00"
-    },
-    {
-     "ticker": "ACN",
-     "signal_date": "2026-12-28",
-     "rs": 90.0,
-     "rank": 9,
-     "stop": 220.39370651245116,
-     "scheduled_for": "2026-12-29",
-     "generated_at": "2026-12-29T04:11:04+00:00"
-    },
-    {
-     "ticker": "BDX",
-     "signal_date": "2026-12-28",
-     "rs": 90.0,
-     "rank": 10,
-     "stop": 206.23170059204102,
-     "scheduled_for": "2026-12-29",
-     "generated_at": "2026-12-29T04:11:04+00:00"
-    },
-    {
-     "ticker": "CAH",
-     "signal_date": "2026-12-28",
-     "rs": 89.0,
-     "rank": 11,
-     "stop": 271.0179940795898,
-     "scheduled_for": "2026-12-29",
-     "generated_at": "2026-12-29T04:11:04+00:00"
-    },
-    {
-     "ticker": "VEEV",
-     "signal_date": "2026-12-28",
-     "rs": 89.0,
-     "rank": 12,
-     "stop": 267.4095928955078,
-     "scheduled_for": "2026-12-29",
-     "generated_at": "2026-12-29T04:11:04+00:00"
-    },
-    {
-     "ticker": "FDS",
-     "signal_date": "2026-12-28",
-     "rs": 87.0,
-     "rank": 13,
-     "stop": 302.63029052734373,
-     "scheduled_for": "2026-12-29",
-     "generated_at": "2026-12-29T04:11:04+00:00"
-    },
-    {
-     "ticker": "VLTO",
-     "signal_date": "2026-12-28",
-     "rs": 87.0,
-     "rank": 14,
-     "stop": 114.23689674377441,
-     "scheduled_for": "2026-12-29",
-     "generated_at": "2026-12-29T04:11:04+00:00"
-    },
-    {
-     "ticker": "AJG",
-     "signal_date": "2026-12-28",
-     "rs": 86.0,
-     "rank": 15,
-     "stop": 278.39970947265624,
-     "scheduled_for": "2026-12-29",
-     "generated_at": "2026-12-29T04:11:04+00:00"
-    },
-    {
-     "ticker": "TGT",
-     "signal_date": "2026-12-28",
-     "rs": 86.0,
-     "rank": 16,
-     "stop": 157.08180236816406,
-     "scheduled_for": "2026-12-29",
-     "generated_at": "2026-12-29T04:11:04+00:00"
-    },
-    {
-     "ticker": "CTAS",
-     "signal_date": "2026-12-28",
-     "rs": 85.0,
-     "rank": 17,
-     "stop": 221.62559585571287,
-     "scheduled_for": "2026-12-29",
-     "generated_at": "2026-12-29T04:11:04+00:00"
-    },
-    {
-     "ticker": "HAS",
-     "signal_date": "2026-12-28",
-     "rs": 85.0,
-     "rank": 18,
-     "stop": 105.04130088806151,
-     "scheduled_for": "2026-12-29",
-     "generated_at": "2026-12-29T04:11:04+00:00"
-    },
-    {
-     "ticker": "MRSH",
-     "signal_date": "2026-12-28",
-     "rs": 85.0,
-     "rank": 19,
-     "stop": 207.86129348754883,
-     "scheduled_for": "2026-12-29",
-     "generated_at": "2026-12-29T04:11:04+00:00"
-    }
-   ]
+   "pending": []
   },
   "retest": {
    "book": "retest",
    "strategy_id": "retest-rs-first/1.0+cfg.d4b20dc660ae",
    "experiment": "cmp-2026-10-20-retest",
    "start": "2026-10-20",
-   "processed_through": "2026-12-28",
-   "equity": 9693.415650715182,
-   "cash": 5134.295716633151,
-   "return_pct": -3.065843492848175,
+   "processed_through": "2026-12-29",
+   "equity": 9734.172753132174,
+   "cash": 1858.2028282054168,
+   "return_pct": -2.6582724686782577,
    "max_drawdown_pct": -5.111994974105816,
    "closed_trades": 8,
-   "open_positions": 3,
-   "pending_orders": 4,
-   "costs_paid_usd": 27.975199046783445,
-   "capital_invested_mean_pct": 25.587229215706213,
-   "sessions_with_position_pct": 54.166666666666664,
+   "open_positions": 5,
+   "pending_orders": 0,
+   "costs_paid_usd": 31.24801911514282,
+   "capital_invested_mean_pct": 26.716275994220823,
+   "sessions_with_position_pct": 55.10204081632652,
    "order_outcomes": {
     "positions": 39,
     "daily_entries": 21,
-    "entered": 11,
-    "ticker_open": 6
+    "entered": 13,
+    "ticker_open": 8
    },
    "positions": [
     {
@@ -270,46 +98,23 @@
      "entry": 232.7100067138672,
      "stop": 218.91930236816407,
      "entry_date": "2026-12-28"
-    }
-   ],
-   "pending": [
-    {
-     "ticker": "AMD",
-     "signal_date": "2026-12-28",
-     "rs": 96.0,
-     "rank": 1,
-     "stop": 446.6268023681641,
-     "scheduled_for": "2026-12-29",
-     "generated_at": "2026-12-29T04:11:04+00:00"
     },
     {
-     "ticker": "CDW",
-     "signal_date": "2026-12-28",
-     "rs": 96.0,
-     "rank": 2,
-     "stop": 175.3469041442871,
-     "scheduled_for": "2026-12-29",
-     "generated_at": "2026-12-29T04:11:04+00:00"
+     "ticker": "AMD",
+     "qty": 3,
+     "entry": 477.3900146484375,
+     "stop": 446.6268023681641,
+     "entry_date": "2026-12-29"
     },
     {
      "ticker": "VLO",
-     "signal_date": "2026-12-28",
-     "rs": 94.0,
-     "rank": 3,
+     "qty": 5,
+     "entry": 368.1300048828125,
      "stop": 352.0324130249023,
-     "scheduled_for": "2026-12-29",
-     "generated_at": "2026-12-29T04:11:04+00:00"
-    },
-    {
-     "ticker": "ILMN",
-     "signal_date": "2026-12-28",
-     "rs": 93.0,
-     "rank": 4,
-     "stop": 218.91930236816407,
-     "scheduled_for": "2026-12-29",
-     "generated_at": "2026-12-29T04:11:04+00:00"
+     "entry_date": "2026-12-29"
     }
-   ]
+   ],
+   "pending": []
   }
  },
  "note": "Forward paper comparison over the common period only. No winner is declared on the first days."

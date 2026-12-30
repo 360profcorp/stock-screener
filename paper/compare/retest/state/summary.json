@@ -1,44 +1,44 @@
 {
- "updated": "2026-12-29T04:11:04+00:00",
+ "updated": "2026-12-30T02:35:16+00:00",
  "book": "retest",
  "comparison": "cmp-2026-10-20",
  "strategy_id": "retest-rs-first/1.0+cfg.d4b20dc660ae",
  "code_fingerprint": "d74e0327e1d0",
- "revision": 49,
- "processed_through": "2026-12-28",
- "cash": 5134.295716633151,
- "open_positions": 3,
- "pending_orders": 4,
+ "revision": 50,
+ "processed_through": "2026-12-29",
+ "cash": 1858.2028282054168,
+ "open_positions": 5,
+ "pending_orders": 0,
  "forward": {
   "genuine_forward": {
    "available": true,
    "contaminated_since": null,
-   "genuine_through": "2026-12-28",
+   "genuine_through": "2026-12-29",
    "reason": null,
    "metrics": {
-    "days": 48,
-    "final_equity": 9693.415650715182,
-    "return_pct": -3.065843492848175,
+    "days": 49,
+    "final_equity": 9734.172753132174,
+    "return_pct": -2.6582724686782577,
     "cagr_pct": NaN,
     "max_drawdown_pct": -5.111994974105816,
-    "current_drawdown_pct": -3.065843492848175,
-    "exposure_pct": 54.166666666666664,
-    "spy_price_return_pct": -3.962027330702933,
-    "excess_vs_spy_price_pct": 0.8961838378547582
+    "current_drawdown_pct": -2.6582724686782577,
+    "exposure_pct": 55.10204081632652,
+    "spy_price_return_pct": -4.262397605101231,
+    "excess_vs_spy_price_pct": 1.6041251364229736
    }
   },
   "observed_portfolio": {
    "contains_reconstructed": false,
    "metrics": {
-    "days": 48,
-    "final_equity": 9693.415650715182,
-    "return_pct": -3.065843492848175,
+    "days": 49,
+    "final_equity": 9734.172753132174,
+    "return_pct": -2.6582724686782577,
     "cagr_pct": NaN,
     "max_drawdown_pct": -5.111994974105816,
-    "current_drawdown_pct": -3.065843492848175,
-    "exposure_pct": 54.166666666666664,
-    "spy_price_return_pct": -3.962027330702933,
-    "excess_vs_spy_price_pct": 0.8961838378547582
+    "current_drawdown_pct": -2.6582724686782577,
+    "exposure_pct": 55.10204081632652,
+    "spy_price_return_pct": -4.262397605101231,
+    "excess_vs_spy_price_pct": 1.6041251364229736
    }
   },
   "timely": {
@@ -50,7 +50,7 @@
     "expectancy_usd": -41.37426192804326,
     "total_pnl_usd": -330.9940954243461
    },
-   "open_positions": 3,
+   "open_positions": 5,
    "note": "trade-level statistics, not a counterfactual portfolio return"
   },
   "reconstructed": {
