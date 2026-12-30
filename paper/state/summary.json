@@ -1,26 +1,14 @@
 {
- "updated": "2026-12-29T04:01:36+00:00",
+ "updated": "2026-12-30T02:16:03+00:00",
  "kind": "forward",
  "experiment": "forward-retest-rs-first-1.0+cfg.d4b20dc660ae",
  "strategy_id": "retest-rs-first/1.0+cfg.d4b20dc660ae",
  "code_fingerprint": "17454c61f631",
- "revision": 54,
- "run_id": "20261229T040136Z",
+ "revision": 55,
+ "run_id": "20261230T021603Z",
  "data_date": "2026-12-28",
- "sessions": [
-  {
-   "day": "2026-12-28",
-   "raw": 28,
-   "queued": 4,
-   "late": false,
-   "processed_late": false
-  }
- ],
- "events": [
-  "BUY CDW 9 @ 186.45 stop 175.35",
-  "BUY CPAY 3 @ 469.87 stop 437.64",
-  "BUY ILMN 7 @ 232.71 stop 218.92"
- ],
+ "sessions": [],
+ "events": [],
  "processed_through": "2026-12-28",
  "cash": 5370.9105736389165,
  "open_positions": 3,
