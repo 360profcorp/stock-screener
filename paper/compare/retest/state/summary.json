@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-30T02:35:16+00:00",
+ "updated": "2026-12-31T02:25:14+00:00",
  "book": "retest",
  "comparison": "cmp-2026-10-20",
  "strategy_id": "retest-rs-first/1.0+cfg.d4b20dc660ae",
  "code_fingerprint": "d74e0327e1d0",
- "revision": 50,
+ "revision": 51,
  "processed_through": "2026-12-29",
  "cash": 1858.2028282054168,
  "open_positions": 5,
