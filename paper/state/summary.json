@@ -1,26 +1,23 @@
 {
- "updated": "2026-12-31T01:58:20+00:00",
+ "updated": "2027-01-01T02:10:46+00:00",
  "kind": "forward",
  "experiment": "forward-retest-rs-first-1.0+cfg.d4b20dc660ae",
  "strategy_id": "retest-rs-first/1.0+cfg.d4b20dc660ae",
  "code_fingerprint": "17454c61f631",
- "revision": 56,
- "run_id": "20261231T015820Z",
- "data_date": "2026-12-29",
+ "revision": 57,
+ "run_id": "20270101T021046Z",
+ "data_date": "2026-12-30",
  "sessions": [
   {
-   "day": "2026-12-29",
-   "raw": 20,
+   "day": "2026-12-30",
+   "raw": 16,
    "queued": 0,
    "late": true,
    "processed_late": true
   }
  ],
- "events": [
-  "BUY AMD 3 @ 477.39 stop 446.63",
-  "BUY VLO 5 @ 368.13 stop 352.03"
- ],
- "processed_through": "2026-12-29",
+ "events": [],
+ "processed_through": "2026-12-30",
  "cash": 2094.817685211183,
  "open_positions": 5,
  "pending_orders": 0,
@@ -45,15 +42,15 @@
   "observed_portfolio": {
    "contains_reconstructed": true,
    "metrics": {
-    "days": 53,
-    "final_equity": 10159.28761013794,
-    "return_pct": 1.5928761013794146,
+    "days": 54,
+    "final_equity": 10126.107663238527,
+    "return_pct": 1.2610766323852607,
     "cagr_pct": NaN,
     "max_drawdown_pct": -2.032033059959859,
-    "current_drawdown_pct": 0.0,
-    "exposure_pct": 43.39622641509434,
-    "spy_price_return_pct": -4.33081563305816,
-    "excess_vs_spy_price_pct": 5.923691734437575
+    "current_drawdown_pct": -0.3265971805572643,
+    "exposure_pct": 44.44444444444444,
+    "spy_price_return_pct": -5.196204717123143,
+    "excess_vs_spy_price_pct": 6.457281349508404
    }
   },
   "timely": {
@@ -105,7 +102,8 @@
    "2026-12-17",
    "2026-12-22",
    "2026-12-23",
-   "2026-12-29"
+   "2026-12-29",
+   "2026-12-30"
   ],
   "benchmark_note": "SPY comparison is price-only (dividends excluded)"
  },
