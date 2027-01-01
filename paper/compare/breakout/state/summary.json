@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T02:25:14+00:00",
+ "updated": "2027-01-01T02:36:59+00:00",
  "book": "breakout",
  "comparison": "cmp-2026-10-20",
  "strategy_id": "breakout-rs-first/1.0+cfg.644e0eb26cdb",
  "code_fingerprint": "d74e0327e1d0",
- "revision": 51,
- "processed_through": "2026-12-29",
+ "revision": 52,
+ "processed_through": "2026-12-31",
  "cash": 4114.399921595498,
  "open_positions": 3,
  "pending_orders": 0,
@@ -13,32 +13,32 @@
   "genuine_forward": {
    "available": true,
    "contaminated_since": null,
-   "genuine_through": "2026-12-29",
+   "genuine_through": "2026-12-31",
    "reason": null,
    "metrics": {
-    "days": 49,
-    "final_equity": 9497.489841639443,
-    "return_pct": -5.025101583605574,
+    "days": 51,
+    "final_equity": 9474.199894129677,
+    "return_pct": -5.258001058703233,
     "cagr_pct": NaN,
     "max_drawdown_pct": -7.969175167695097,
-    "current_drawdown_pct": -7.027479483839361,
-    "exposure_pct": 44.89795918367347,
-    "spy_price_return_pct": -4.262397605101231,
-    "excess_vs_spy_price_pct": -0.7627039785043426
+    "current_drawdown_pct": -7.255468685067945,
+    "exposure_pct": 47.05882352941176,
+    "spy_price_return_pct": -5.934596628681554,
+    "excess_vs_spy_price_pct": 0.6765955699783213
    }
   },
   "observed_portfolio": {
    "contains_reconstructed": false,
    "metrics": {
-    "days": 49,
-    "final_equity": 9497.489841639443,
-    "return_pct": -5.025101583605574,
+    "days": 51,
+    "final_equity": 9474.199894129677,
+    "return_pct": -5.258001058703233,
     "cagr_pct": NaN,
     "max_drawdown_pct": -7.969175167695097,
-    "current_drawdown_pct": -7.027479483839361,
-    "exposure_pct": 44.89795918367347,
-    "spy_price_return_pct": -4.262397605101231,
-    "excess_vs_spy_price_pct": -0.7627039785043426
+    "current_drawdown_pct": -7.255468685067945,
+    "exposure_pct": 47.05882352941176,
+    "spy_price_return_pct": -5.934596628681554,
+    "excess_vs_spy_price_pct": 0.6765955699783213
    }
   },
   "timely": {
@@ -79,7 +79,8 @@
    "2026-12-17",
    "2026-12-18",
    "2026-12-22",
-   "2026-12-23"
+   "2026-12-23",
+   "2026-12-30"
   ],
   "benchmark_note": "SPY comparison is price-only (dividends excluded)"
  },
